@@ -4,7 +4,7 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>TikTok Coins - محفظة</title>
-<style>
+<style>.buy-now {background:#ff2d55;color:#fff;border:none;}
   :root{--bg:#0f0f0f;--card:#111;--muted:#9aa0a6;--accent1:#25F4EE;--accent2:#FE2C55;--success:#22c55e;--text:#E6E6E6}
   body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,Helvetica,sans-serif}
   .app{max-width:980px;margin:20px auto;padding:18px}
@@ -120,5 +120,13 @@ document.getElementById('payNow').addEventListener('click', ()=>{
   }, 1800);
 });
 </script>
-</body>
-</html>
+</body><script>
+document.querySelectorAll('.pack').forEach(p=>p.onclick=()=>{
+  document.getElementById('selectedBox').textContent=p.textContent.trim();
+});
+</script>
+</html><div class="payment">
+  <span class="title">Visa</span>
+  <span>1234 ****</span>
+  <img src="visa.png" alt="Visa logo">
+</div>
